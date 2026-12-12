@@ -1,17 +1,20 @@
 {
   "expo": {
     "name": "CalKula",
-    "slug": "CalKula",
+    "slug": "calkula",
+    "scheme": "calkula",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "ios": {
+      "bundleIdentifier": "com.calkula.app",
       "supportsTablet": true
     },
     "android": {
+      "package": "com.calkula.app",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#060B18",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -20,6 +23,15 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-sharing"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "46d3cecd-162f-4e23-af37-e22a1815dff4"
+      }
     }
   }
 }

@@ -1,0 +1,23 @@
+export type FinanceStackParamList = {
+  FinanceHub: undefined;
+  Credit: undefined;
+  TvaAutoEnt: undefined;
+  Savings: undefined;
+  Overtime: undefined;
+  Calculator: undefined;
+  Daret: undefined;
+  Budget: undefined;
+  CurrencyDotation: undefined;
+  Zakat: undefined;
+  SplitBill: undefined;
+  Utilities: undefined;
+  Severance: undefined;
+  Retirement: undefined;
+  JobCompare: undefined;
+  Holidays: undefined;
+  RealEstate: undefined;
+  CarVignette: undefined;
+  Invoice: undefined;
+  EcommerceCod: undefined;
+  CorporateTax: undefined;
+};
